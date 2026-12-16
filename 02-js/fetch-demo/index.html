@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>远程数据渲染</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 48px 16px;
+      background: #f1efe8;
+      color: #2c2c2a;
+      font-family: system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+      line-height: 1.6;
+    }
+
+    .app {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 28px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: 20px;
+      font-weight: 500;
+      color: #26215c;
+    }
+
+    #status {
+      color: #888780;
+      font-size: 14px;
+    }
+
+    #status.error {
+      color: #a32d2d;
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      padding: 10px 0;
+      border-bottom: 1px solid #f1efe8;
+    }
+
+    li.done {
+      color: #b4b2a9;
+      text-decoration: line-through;
+    }
+
+    .tip {
+      margin-top: 18px;
+      font-size: 12px;
+      color: #b4b2a9;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <h1>远程数据渲染</h1>
+    <p id="status">准备加载...</p>
+    <ul id="list"></ul>
+    <p class="tip">必须用 Live Server 打开，双击 HTML 会因 CORS 失败。</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

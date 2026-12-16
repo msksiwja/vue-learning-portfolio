@@ -1,0 +1,22 @@
+# 依赖产物（每个项目重新安装即可，不要提交）
+node_modules/
+
+# 构建产物（部署时重新构建，不要提交）
+dist/
+
+# 本地环境变量
+.env.local
+.env.*.local
+
+# 编辑器与系统文件
+.vscode/
+.workbuddy/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# 日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

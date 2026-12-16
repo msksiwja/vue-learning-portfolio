@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background: #f1efe8;
+  color: #2c2c2a;
+  font-family: system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 32px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.avatar {
+  border-radius: 50%;
+}
+
+h1 {
+  margin: 16px 0 8px;
+  font-size: 24px;
+  font-weight: 500;
+  color: #26215c;
+}
+
+h2 {
+  margin: 28px 0 8px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #26215c;
+}
+
+p {
+  margin: 8px 0;
+}
+
+.muted {
+  color: #888780;
+  font-size: 13px;
+}
+
+.skill-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-list li {
+  padding: 6px 0;
+  border-bottom: 1px solid #f1efe8;
+}
+
+a {
+  color: #534ab7;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+hr {
+  margin: 28px 0 0;
+  border: none;
+  border-top: 1px solid #f1efe8;
+}
+
+.subscribe {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+  text-align: left;
+}
+
+.subscribe label {
+  font-size: 13px;
+  color: #5f5e5a;
+}
+
+.subscribe input {
+  padding: 10px 12px;
+  border: 1px solid #d3d1c7;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  outline-color: #534ab7;
+}
+
+.subscribe button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #534ab7;
+  color: #ffffff;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.subscribe button:hover {
+  background: #3c3489;
+}

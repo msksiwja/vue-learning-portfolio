@@ -1,0 +1,16 @@
+[
+  { "id": 1, "type": "expense", "amount": 38, "category": "餐饮", "note": "午餐", "date": "2026-12-09" },
+  { "id": 2, "type": "expense", "amount": 12, "category": "交通", "note": "地铁", "date": "2026-12-09" },
+  { "id": 3, "type": "expense", "amount": 268, "category": "购物", "note": "机械键盘", "date": "2026-12-08" },
+  { "id": 4, "type": "expense", "amount": 56, "category": "餐饮", "note": "晚餐", "date": "2026-12-08" },
+  { "id": 5, "type": "income", "amount": 12000, "category": "工资", "note": "十一月工资", "date": "2026-12-07" },
+  { "id": 6, "type": "expense", "amount": 2800, "category": "居住", "note": "房租", "date": "2026-12-07" },
+  { "id": 7, "type": "expense", "amount": 45, "category": "娱乐", "note": "电影票", "date": "2026-12-06" },
+  { "id": 8, "type": "expense", "amount": 28, "category": "餐饮", "note": "早餐", "date": "2026-12-06" },
+  { "id": 9, "type": "expense", "amount": 35, "category": "交通", "note": "打车", "date": "2026-12-05" },
+  { "id": 10, "type": "expense", "amount": 129, "category": "购物", "note": "买了两本书", "date": "2026-12-05" },
+  { "id": 11, "type": "income", "amount": 800, "category": "兼职", "note": "稿费", "date": "2026-12-04" },
+  { "id": 12, "type": "expense", "amount": 42, "category": "餐饮", "note": "午餐", "date": "2026-12-04" },
+  { "id": 13, "type": "expense", "amount": 60, "category": "其他", "note": "日用品", "date": "2026-12-03" },
+  { "id": 14, "type": "expense", "amount": 68, "category": "餐饮", "note": "聚餐", "date": "2026-12-03" }
+]

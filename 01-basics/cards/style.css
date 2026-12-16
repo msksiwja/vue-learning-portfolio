@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 48px 24px;
+  background: #f1efe8;
+  color: #2c2c2a;
+  font-family: system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+  line-height: 1.6;
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.page-head {
+  margin-bottom: 28px;
+}
+
+.page-head h1 {
+  margin: 0 0 4px;
+  font-size: 26px;
+  font-weight: 500;
+  color: #26215c;
+}
+
+.page-head p {
+  margin: 0;
+  color: #5f5e5a;
+  font-size: 14px;
+}
+
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.card-item {
+  flex: 1;
+  min-width: 220px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e5e3da;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.num {
+  display: block;
+  font-size: 13px;
+  color: #888780;
+  letter-spacing: 0.08em;
+}
+
+.card-item h2 {
+  margin: 10px 0 6px;
+  font-size: 17px;
+  font-weight: 500;
+  color: #26215c;
+}
+
+.card-item p {
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: #5f5e5a;
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #f1efe8;
+  color: #5f5e5a;
+  font-size: 12px;
+}
+
+.tag.done {
+  background: #e1f5ee;
+  color: #0f6e56;
+}
